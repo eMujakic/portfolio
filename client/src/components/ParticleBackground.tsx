@@ -31,14 +31,14 @@ const  ParticlesBackground = () => {
     () => ({
       background: {
         color: {
-          value: "#0f0f0f",
+          value: "#121212",
         },
       },
-      fpsLimit: 120,
+      fpsLimit: 60,
       interactivity: {
         events: {
           onClick: {
-            enable: true,
+            enable: false,
             mode: "push",
           },
           onHover: {
@@ -48,7 +48,7 @@ const  ParticlesBackground = () => {
         },
         modes: {
           push: {
-            quantity: 4,
+            quantity: 1,
           },
           repulse: {
             distance: 200,
@@ -61,11 +61,7 @@ const  ParticlesBackground = () => {
           value: "#ffffff",
         },
         links: {
-          color: "#ffffff",
-          distance: 150,
-          enable: true,
-          opacity: 0.05,
-          width: 1,
+          enable: false,
         },
         move: {
           direction: MoveDirection.none,
@@ -74,23 +70,23 @@ const  ParticlesBackground = () => {
             default: OutMode.out,
           },
           random: false,
-          speed: 2,
+          speed: 1,
           straight: false,
         },
         number: {
           density: {
             enable: true,
           },
-          value: 70,
+          value: 20,
         },
         opacity: {
-          value: 0.05,
+          value: 1,
         },
         shape: {
           type: "circle",
         },
         size: {
-          value: { min: 1, max: 5 },
+          value: { min: 1, max: 2 },
         },
       },
       detectRetina: true,

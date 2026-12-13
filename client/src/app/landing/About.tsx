@@ -92,14 +92,14 @@ const About = () => {
                   <strong>B.S. in Computer Science</strong> - Western Governors
                   Unviersity, August 2025
                 </li>
-                <li>
+                {/* <li>
                   <i>Releveant Coursework</i>: Data Structures and Algorithms, Artificial Intelligence,
                   Computer Architecture...
-                </li>
-                {/* <li>
+                </li> */}
+                <li>
                   <strong>M.S. in Computer Science</strong> - Georgia Institute of Technology,
                    Expected December 2027
-                </li> */}
+                </li>
                 <br />
                 <h4 className="text-xl font-bold mb-4">📜 Certifications</h4>
                 <li>

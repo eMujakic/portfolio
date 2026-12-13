@@ -20,32 +20,31 @@ const Projects = () => {
           <h2 className="section-heading">Featured Projects</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {/* <div
+            <div
               className="p-6 rounded-xl border border-white/10 hover:-translate-y-1
                      hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all bg-[#0f0f0f]"
             >
               <h3 className="text-xl font-bold mb-2">
-                C Chess Engine
+                STM32F407 Driver Suite
               </h3>
               <p className="text-gray-400 mb-4 md:text-lg">
-                An open-source C chess engine I developed which implements a robust framework for chess gameplay,
-                utilizing efficient algorithms and data structures.
-                Features a compact board representation through bitboards,
-                enabling legal move generation while adhering to all chess rules.
-                This engine employs the Minimax algorithm enhanced with alpha-beta pruning to optimize search efficiency.
-                A heuristic evaluation function assesses board states based on material balance, piece activity,
-                and control of key squares, guiding the engine's move selection.
+                Developed register-level GPIO, SPI, I2C, USART, NVIC, and RCC drivers for the STM32F407
+                (ARM Cortex-M4) microcontroller in bare-metal C, without vendor HAL libraries. Implemented blocking and interrupt-driven communication for SPI, I2C, and USART, GPIO
+                external interrupts via EXTI, and application callbacks for transfer completion and error
+                event notification.
+
               </p>
               <div className="flex flex-wrap gap-2 mb-4 justify-center md:justify-start">
                 {[
-                  "Open-Source",
+                  "STM32",
                   "C",
-                  "CUnit",
-                  "CMake",
-                  "Artificial Intelligence",
-                  "Minimax Algorithm",
-                  "Alpha-Beta Pruning",
-                  "Dynamic Programming",
+                  "Embedded Systems",
+                  "Bare-Metal",
+                  "Driver Development",
+                  "ARM Cortex-M",
+                  "Interrupts",
+                  "Logic Analyzer",
+                  "Datasheet Interpretation",
                 ].map((tech, key) => (
                   <span key={key} className="tech-icon">
                     {tech}
@@ -55,14 +54,14 @@ const Projects = () => {
 
               <div className="flex justify-between items-center">
                 <a
-                  href="https://github.com/eMujakic/ACC-Engine"
+                  href="https://github.com/eMujakic/stm32f407-drivers"
                   target="_blank"
                   className="text-blue-400 hover:text-blue-200 transition-colors my-4 mx-auto md:mx-0"
                 >
                   View Project ➡
                 </a>
               </div>
-            </div> */}
+            </div>
             <div
               className="p-6 rounded-xl border border-white/10 hover:-translate-y-1
                      hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all bg-[#0f0f0f]"
@@ -113,7 +112,7 @@ const Projects = () => {
                      hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all bg-[#0f0f0f]"
             >
               <h3 className="text-xl font-bold mb-2">
-                Breadboard Power Supply{" "}
+                3.3V/5V Power Supply{" "}
               </h3>
               <p className="text-gray-400 mb-4 md:text-lg">
                 A custom breadboard switching power supply with 5V and 3.3V regulated outputs. 
@@ -139,46 +138,7 @@ const Projects = () => {
 
               <div className="flex justify-between items-center">
                 <a
-                  href="https://github.com/eMujakic/Breadboard_PSU/blob/main/3D_Model.png"
-                  target="_blank"
-                  className="text-blue-400 hover:text-blue-200 transition-colors my-4 mx-auto md:mx-0"
-                >
-                  View Project ➡
-                </a>
-              </div>
-            </div>
-            <div
-              className="p-6 rounded-xl border border-white/10 hover:-translate-y-1
-                     hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all bg-[#0f0f0f]"
-            >
-              <h3 className="text-xl font-bold mb-2">
-                Technical Knowledge Base{" "}
-              </h3>
-              <p className="text-gray-400 mb-4 md:text-lg">
-                A knowledge hub to store and share my notes in the fields of computer engineering/science,
-                electrical engineering, and mathematics. I detail key concepts in areas such as artificial intelligence,
-                digital logic, and computer architecture. I also provide in-depth summaries of
-                foundational textbooks such as <i>Artificial Intelligence: A Modern Approach</i> and <i>Computer Organization and Design</i>.
-              </p>
-              <div className="flex flex-wrap gap-2 mb-4 justify-center md:justify-start">
-                {[
-                  "Computer Science",
-                  "Computer Engineering",
-                  'Embedded Engineering',
-                  "Artificial Intelligence",
-                  "Electrical Engineering",
-                  "Machine Learning",
-                  "Computer Architecture"
-                ].map((tech, key) => (
-                  <span key={key} className="tech-icon">
-                    {tech}
-                  </span>
-                ))}
-              </div>
-
-              <div className="flex justify-between items-center">
-                <a
-                  href="https://emujakic.github.io/TechKB/"
+                  href="https://github.com/eMujakic/Breadboard_PSU/"
                   target="_blank"
                   className="text-blue-400 hover:text-blue-200 transition-colors my-4 mx-auto md:mx-0"
                 >
